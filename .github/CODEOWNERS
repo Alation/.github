@@ -1,1 +1,4 @@
-* @Alation/developer-platform
+# Managed by Alation/octoinfra.
+# Source: infrastructure/plans/repositories/.github/codeowners.yaml
+# Direct edits are blocked. To change ownership, open a PR on that file.
+* @Alation/squad-developer-platform
